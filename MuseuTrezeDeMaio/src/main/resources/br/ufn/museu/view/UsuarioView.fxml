@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.ufn.museu.controller.UsuarioController"
+      spacing="15"
+      prefWidth="950"
+      prefHeight="650"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="25" right="25"
+                bottom="25" left="25"/>
+    </padding>
+
+    <Label text="Gerenciamento de usuários"
+           styleClass="titulo"/>
+
+    <GridPane hgap="15" vgap="10">
+
+        <Label text="ID"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="0"/>
+
+        <TextField fx:id="txtId"
+                   editable="false"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="0"/>
+
+        <Label text="Nome"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="1"/>
+
+        <TextField fx:id="txtNome"
+                   prefWidth="300"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="1"/>
+
+        <Label text="E-mail"
+               GridPane.columnIndex="0"
+               GridPane.rowIndex="2"/>
+
+        <TextField fx:id="txtEmail"
+                   GridPane.columnIndex="1"
+                   GridPane.rowIndex="2"/>
+
+        <Label text="Senha"
+               GridPane.columnIndex="2"
+               GridPane.rowIndex="1"/>
+
+        <PasswordField fx:id="txtSenha"
+                       GridPane.columnIndex="3"
+                       GridPane.rowIndex="1"/>
+
+        <Label text="Perfil"
+               GridPane.columnIndex="2"
+               GridPane.rowIndex="2"/>
+
+        <ComboBox fx:id="cbPerfil"
+                  prefWidth="200"
+                  GridPane.columnIndex="3"
+                  GridPane.rowIndex="2"/>
+
+        <CheckBox fx:id="chkAtivo"
+                  text="Usuário ativo"
+                  GridPane.columnIndex="1"
+                  GridPane.rowIndex="3"/>
+
+    </GridPane>
+
+    <HBox spacing="10">
+
+        <Button text="Novo" onAction="#onNovo"/>
+
+        <Button text="Salvar" onAction="#onSalvar"/>
+
+        <Button text="Ativar" onAction="#onAtivar"/>
+
+        <Button text="Desativar" onAction="#onDesativar"/>
+
+    </HBox>
+
+    <TableView fx:id="tableUsuarios"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         text="ID"
+                         prefWidth="60"/>
+
+            <TableColumn fx:id="colNome"
+                         text="Nome"
+                         prefWidth="230"/>
+
+            <TableColumn fx:id="colEmail"
+                         text="E-mail"
+                         prefWidth="260"/>
+
+            <TableColumn fx:id="colPerfil"
+                         text="Perfil"
+                         prefWidth="180"/>
+
+            <TableColumn fx:id="colAtivo"
+                         text="Situação"
+                         prefWidth="120"/>
+
+        </columns>
+
+    </TableView>
+
+</VBox>

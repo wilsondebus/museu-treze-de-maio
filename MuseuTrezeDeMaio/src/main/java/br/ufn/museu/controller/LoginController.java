@@ -60,9 +60,11 @@ public class LoginController {
                     getClass().getResource(
                             "/br/ufn/museu/view/PrincipalView.fxml"));
 
-            Scene scene = new Scene(loader.load());
 
             SessaoUsuario.setUsuario(usuario);
+
+
+            Scene scene = new Scene(loader.load());
 
             Stage stage = (Stage) txtEmail.getScene().getWindow();
 

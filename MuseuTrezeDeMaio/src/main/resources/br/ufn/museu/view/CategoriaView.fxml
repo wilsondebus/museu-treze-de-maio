@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.ufn.museu.controller.CategoriaController"
+      spacing="15"
+      prefWidth="800"
+      prefHeight="500"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="25" right="25"
+                bottom="25" left="25"/>
+    </padding>
+
+    <Label text="Gerenciamento de categorias"
+           styleClass="titulo"/>
+
+    <HBox spacing="15">
+
+        <VBox spacing="5">
+            <Label text="ID"/>
+            <TextField fx:id="txtId"
+                       editable="false"
+                       prefWidth="80"/>
+        </VBox>
+
+        <VBox spacing="5">
+            <Label text="Nome da categoria"/>
+            <TextField fx:id="txtNome"
+                       prefWidth="400"/>
+        </VBox>
+
+    </HBox>
+
+    <HBox spacing="10">
+
+        <Button text="Novo"
+                onAction="#onNovo"/>
+
+        <Button text="Salvar"
+                onAction="#onSalvar"/>
+
+        <Button text="Excluir"
+                onAction="#onExcluir"/>
+
+    </HBox>
+
+    <TableView fx:id="tableCategorias"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         text="ID"
+                         prefWidth="100"/>
+
+            <TableColumn fx:id="colNome"
+                         text="Categoria"
+                         prefWidth="600"/>
+
+        </columns>
+
+    </TableView>
+
+</VBox>

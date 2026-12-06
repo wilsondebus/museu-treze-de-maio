@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="br.ufn.museu.controller.PrincipalController"
+            fx:id="painelPrincipal"
+            prefWidth="1200"
+            prefHeight="800"
+            stylesheets="@../css/style.css">
+
+    <top>
+
+        <HBox spacing="20"
+              alignment="CENTER_LEFT"
+              style="-fx-background-color: #604332;">
+
+            <padding>
+                <Insets top="20" bottom="20"
+                        left="25" right="25"/>
+            </padding>
+
+            <Label text="Museu Treze de Maio"
+                   style="-fx-text-fill: white;
+                          -fx-font-size: 24px;
+                          -fx-font-weight: bold;"/>
+
+            <Region HBox.hgrow="ALWAYS"/>
+
+            <Label fx:id="lblUsuario"
+                   style="-fx-text-fill: white;"/>
+
+        </HBox>
+
+    </top>
+
+    <left>
+
+        <VBox spacing="15"
+              prefWidth="210"
+              style="-fx-background-color: #e6d8c6;">
+
+            <padding>
+                <Insets top="25" right="15"
+                        bottom="25" left="15"/>
+            </padding>
+
+            <Button text="Feed de notícias"
+                    onAction="#onFeed"
+                    maxWidth="Infinity"/>
+
+            <Button fx:id="btnNoticias"
+                    text="Notícias"
+                    onAction="#onNoticias"
+                    maxWidth="Infinity"/>
+
+            <Button fx:id="btnCategorias"
+                    text="Categorias"
+                    onAction="#onCategorias"
+                    maxWidth="Infinity"/>
+
+            <Button fx:id="btnUsuarios"
+                    text="Usuários"
+                    onAction="#onUsuarios"
+                    maxWidth="Infinity"/>
+
+            <Button text="Meu perfil"
+                    onAction="#onPerfil"
+                    maxWidth="Infinity"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <Button text="Sair"
+                    onAction="#onSair"
+                    maxWidth="Infinity"/>
+
+        </VBox>
+
+    </left>
+
+    <center>
+        <StackPane/>
+    </center>
+
+</BorderPane>

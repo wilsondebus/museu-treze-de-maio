@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.ufn.museu.controller.PerfilController"
+      spacing="12"
+      prefWidth="650"
+      prefHeight="550"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="30" right="40"
+                bottom="30" left="40"/>
+    </padding>
+
+    <Label text="Meu perfil"
+           styleClass="titulo"/>
+
+    <Label text="Nome"/>
+    <TextField fx:id="txtNome"/>
+
+    <Label text="E-mail"/>
+    <TextField fx:id="txtEmail"/>
+
+    <Separator/>
+
+    <Label text="Alterar senha (opcional)"/>
+
+    <Label text="Senha atual"/>
+    <PasswordField fx:id="txtSenhaAtual"/>
+
+    <Label text="Nova senha"/>
+    <PasswordField fx:id="txtNovaSenha"/>
+
+    <Label text="Confirmar nova senha"/>
+    <PasswordField fx:id="txtConfirmarSenha"/>
+
+    <Button text="Salvar alterações"
+            onAction="#onSalvar"/>
+
+</VBox>
