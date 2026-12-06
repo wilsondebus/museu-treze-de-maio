@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.ImageView?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.ufn.museu.controller.NoticiaController"
+      spacing="12"
+      prefWidth="950"
+      prefHeight="750"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="20" right="20"
+                bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Gerenciamento de notícias"
+           styleClass="titulo"/>
+
+    <HBox spacing="20">
+
+        <VBox spacing="8" HBox.hgrow="ALWAYS">
+
+            <Label text="ID"/>
+
+            <TextField fx:id="txtId"
+                       editable="false"
+                       maxWidth="100"/>
+
+            <Label text="Título"/>
+
+            <TextField fx:id="txtTitulo"/>
+
+            <Label text="Resumo"/>
+
+            <TextArea fx:id="txtResumo"
+                      prefRowCount="2"
+                      wrapText="true"/>
+
+            <Label text="Texto da notícia"/>
+
+            <TextArea fx:id="txtTexto"
+                      prefRowCount="5"
+                      wrapText="true"/>
+
+            <Label text="Categoria"/>
+
+            <ComboBox fx:id="cbCategoria"
+                      prefWidth="300"/>
+
+            <CheckBox fx:id="chkDestaque"
+                      text="Notícia em destaque"/>
+
+        </VBox>
+
+        <VBox spacing="10" alignment="TOP_CENTER">
+
+            <Label text="Imagem de capa"/>
+
+            <ImageView fx:id="imgCapa"
+                       fitWidth="240"
+                       fitHeight="170"
+                       preserveRatio="true"/>
+
+            <Button text="Selecionar imagem"
+                    onAction="#onSelecionarImagem"/>
+
+        </VBox>
+
+    </HBox>
+
+    <HBox spacing="10">
+
+        <Button text="Novo" onAction="#onNovo"/>
+
+        <Button text="Salvar" onAction="#onSalvar"/>
+
+        <Button text="Publicar" onAction="#onPublicar"/>
+
+        <Button text="Arquivar" onAction="#onArquivar"/>
+
+    </HBox>
+
+    <TableView fx:id="tableNoticias"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colId"
+                         text="ID" prefWidth="60"/>
+
+            <TableColumn fx:id="colTitulo"
+                         text="Título" prefWidth="420"/>
+
+            <TableColumn fx:id="colStatus"
+                         text="Situação" prefWidth="150"/>
+
+            <TableColumn fx:id="colData"
+                         text="Publicação" prefWidth="200"/>
+
+        </columns>
+
+    </TableView>
+
+</VBox>

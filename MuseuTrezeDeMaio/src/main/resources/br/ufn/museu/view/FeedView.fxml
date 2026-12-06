@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="br.ufn.museu.controller.FeedController"
+      spacing="20"
+      prefWidth="950"
+      prefHeight="650"
+      stylesheets="@../css/style.css">
+
+    <padding>
+        <Insets top="25" right="25"
+                bottom="25" left="25"/>
+    </padding>
+
+    <Label text="Notícias do Museu"
+           styleClass="titulo"/>
+
+    <Label text="Acompanhe as novidades, eventos e exposições."/>
+
+    <HBox spacing="10">
+
+        <TextField fx:id="txtPesquisa"
+                   promptText="Pesquisar notícia..."
+                   HBox.hgrow="ALWAYS"/>
+
+        <Button text="Pesquisar"
+                onAction="#onPesquisar"/>
+
+    </HBox>
+
+    <HBox spacing="10">
+
+        <ComboBox fx:id="cbCategoria"
+                  promptText="Categoria"
+                  prefWidth="250"/>
+
+        <Button text="Filtrar"
+                onAction="#onFiltrar"/>
+
+        <Button text="Limpar"
+                onAction="#onLimparFiltro"/>
+
+    </HBox>
+
+    <TableView fx:id="tableFeed"
+               VBox.vgrow="ALWAYS">
+
+        <columns>
+
+            <TableColumn fx:id="colTitulo"
+                         text="Título"
+                         prefWidth="250"/>
+
+            <TableColumn fx:id="colResumo"
+                         text="Resumo"
+                         prefWidth="340"/>
+
+            <TableColumn fx:id="colData"
+                         text="Publicação"
+                         prefWidth="180"/>
+
+            <TableColumn fx:id="colDestaque"
+                         text="Destaque"
+                         prefWidth="100"/>
+
+        </columns>
+
+    </TableView>
+
+    <Button text="Ler notícia completa"
+            onAction="#onVisualizar"/>
+
+</VBox>
