@@ -1,0 +1,52 @@
+.root {
+    -fx-font-family: "Arial";
+    -fx-font-size: 14px;
+    -fx-background-color: #f5f1e8;
+}
+
+.titulo {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #453123;
+}
+
+.label {
+    -fx-text-fill: #453123;
+}
+
+.text-field,
+.password-field,
+.text-area,
+.combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #c9bfb0;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding: 8px;
+}
+
+.button {
+    -fx-background-color: #604332;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 5px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #805c43;
+}
+
+.mensagem {
+    -fx-text-fill: #b32626;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #c9bfb0;
+}
+
+.table-view .column-header {
+    -fx-background-color: #e6d8c6;
+}
