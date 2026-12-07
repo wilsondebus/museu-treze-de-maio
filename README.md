@@ -286,7 +286,7 @@ GitHub: https://github.com/henriquefloresh
 
 Responsável pela elaboração dos relatórios e da documentação acadêmica, na modelagem e estruturação do banco de dados e no desenvolvimento das interfaces gráficas do sistema.
 
-GitHub: [vlss20](https://github.com/vlss20)
+GitHub: https://github.com/vlss20
 
 ## Instituição de ensino
 
