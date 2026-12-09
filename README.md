@@ -241,7 +241,7 @@ e merges durante o processo de desenvolvimento.
 ## Testes
 
 O sistema foi submetido a testes funcionais nos ambientes
-de desenvolvimento dos dois integrantes, contemplando:
+de desenvolvimento da equipe, contemplando:
 
 - Conexão com o banco de dados.
 - Autenticação de usuários.
